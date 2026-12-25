@@ -31,5 +31,13 @@
     "rbac"
   ],
   "author": "SmartPark Team",
-  "license": "ISC"
+  "license": "ISC",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/SP-1512/SmartPark.git"
+  },
+  "homepage": "https://github.com/SP-1512/SmartPark#readme",
+  "bugs": {
+    "url": "https://github.com/SP-1512/SmartPark/issues"
+  }
 }

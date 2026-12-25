@@ -129,8 +129,8 @@ SmartPark-Prototype-Fixed/
 
 ### 1. Clone & Install
 ```bash
-git clone <your-repository-url>
-cd SmartPark-Prototype-Fixed
+git clone https://github.com/SP-1512/SmartPark.git
+cd SmartPark
 npm install
 ```
 
