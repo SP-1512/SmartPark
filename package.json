@@ -1,0 +1,35 @@
+{
+  "name": "smartpark-intelligent-system",
+  "version": "1.0.0",
+  "description": "SmartPark Intelligent Parking Management System with Express 5, native SQLite3 (WAL mode), WebSockets, MapLibre GL JS, JWT/bcrypt RBAC, and OOAD Strategy & State design patterns.",
+  "main": "server/src/server.js",
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "scripts": {
+    "start": "node server/src/server.js",
+    "seed": "node server/src/database/seed.js",
+    "test": "node server/test-suite.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "cors": "^2.8.5",
+    "express": "^5.2.1",
+    "jsonwebtoken": "^9.0.2",
+    "ws": "^8.22.0"
+  },
+  "keywords": [
+    "smartpark",
+    "parking-management",
+    "ooad",
+    "uml",
+    "express",
+    "sqlite",
+    "websockets",
+    "maplibre-gl",
+    "jwt",
+    "rbac"
+  ],
+  "author": "SmartPark Team",
+  "license": "ISC"
+}
